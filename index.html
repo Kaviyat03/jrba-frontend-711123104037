@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <!-- AI-assisted: Document setup -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Shop locally sourced millets, cold-pressed oils, spices and healthy snacks from Thendral Organics in Coimbatore.">
+    <title>Thendral Organics – Shop</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- AI-assisted: Reusable brand and interface icons -->
+    <svg class="symbols" width="0" height="0" aria-hidden="true">
+        <defs>
+            <symbol id="leaves" viewBox="0 0 48 48">
+                <path fill="currentColor" d="M21 31C14 13 31 6 46 3c-3 5 1 31-21 31 2-7 7-15 13-21-9 7-14 14-16 23l-1 8h-3c0-6 1-10 3-13Z"/>
+                <path fill="#78a838" d="M17 34C5 35 3 24 1 15c9 1 18 5 17 15-2-3-6-7-11-10 4 4 8 9 10 14Z"/>
+            </symbol>
+            <symbol id="bag" viewBox="0 0 24 24">
+                <path d="M4.8 7.5h14.4l1.5 12a2 2 0 0 1-2 2.1H5.3a2 2 0 0 1-2-2.1zM8.5 10V6a3.5 3.5 0 0 1 7 0v4"/>
+            </symbol>
+            <symbol id="pin" viewBox="0 0 24 24">
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/>
+                <circle cx="12" cy="10" r="2.7"/>
+            </symbol>
+        </defs>
+    </svg>
+
+    <!-- AI-assisted: Header, primary navigation and static cart summary -->
+    <header id="home">
+        <div class="container header-inner">
+            <a class="brand" href="#home">
+                <svg aria-hidden="true"><use href="#leaves"/></svg>
+                <span>Thendral <small>Organics</small></span>
+            </a>
+            <nav aria-label="Main">
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="cart">
+                <svg class="icon" aria-hidden="true"><use href="#bag"/></svg>
+                <span>Cart: <span id="cart-count">0</span> items <span class="divider">|</span> <span id="cart-total">₹0.00</span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- AI-assisted: Hero introduction and product link -->
+        <section class="hero" aria-labelledby="hero-title">
+            <!-- AI-assisted: Background of foothills, palms and cultivated fields -->
+            <svg class="landscape" aria-hidden="true" viewBox="0 0 1100 500" preserveAspectRatio="none">
+                <defs>
+                    <linearGradient id="haze">
+                        <stop stop-color="white" stop-opacity="0"/>
+                        <stop offset=".5" stop-color="white" stop-opacity=".7"/>
+                        <stop offset="1" stop-color="white"/>
+                    </linearGradient>
+                    <mask id="distance"><path fill="url(#haze)" d="M0 0h1100v500H0z"/></mask>
+                    <g id="palm" fill="#899954">
+                        <path d="M-1 0Q18 64 10 129h8Q20 57 1 0"/>
+                        <path d="M0 0Q-37-36-70 5l16-8-2 4 17-8-3 5 19-5-3 3ZM0 0Q-22-53-57-38l16 3-4 2 16 5-4 1 19 13-6-1ZM-2 0Q17-50 61-24l-18-1 4 3-23 3 4 1ZM0 0Q43-19 65 28L48 15l3 6-18-13 3 5-16-10 3 4Z"/>
+                        <path d="M2-2Q-47-8-46 47l8-15-1 6 9-18 1 7 8-14v6ZM0-2Q38 2 31 42l-5-13-1 5-7-17-1 6ZM0 2Q-5-45 19-50l-8 9 6-2-8 10 3-1-7 16Z"/>
+                    </g>
+                </defs>
+                <g mask="url(#distance)">
+                    <circle cx="874" cy="160" r="81" fill="#f9d47f"/>
+                    <path fill="#e9dfb0" d="M180 355Q271 301 330 306T503 239L618 257Q739 199 783 226L893 177Q932 155 955 169L1030 121Q1051 110 1100 136V500H180Z"/>
+                    <path fill="#cdd3a1" d="M125 408Q283 309 344 335L510 292Q605 253 735 284L895 218Q952 189 981 199L1059 165Q1082 150 1100 163V500H125Z"/>
+                    <path fill="#abb97d" d="M488 405Q745 242 862 275Q914 274 989 239T1100 219V500H488Z"/>
+                    <g opacity=".8">
+                        <use href="#palm" transform="translate(1027 160) rotate(-8) scale(.93)"/>
+                        <use href="#palm" transform="translate(1088 185) rotate(13) scale(.78)"/>
+                        <use href="#palm" transform="translate(954 246) scale(.44)"/>
+                        <use href="#palm" transform="translate(309 322) scale(.55)"/>
+                        <use href="#palm" transform="translate(349 338) scale(-.42 .42)"/>
+                    </g>
+                    <path d="M0 450Q306 316 516 369T1100 257V500H0Z" fill="#e2cf81"/>
+                    <path d="M0 455Q200 385 548 404T1100 313V500H0Z" fill="#b7c177"/>
+                    <path d="M230 500Q598 432 1100 357V500Z" fill="#8ea461"/>
+                    <g stroke="#fff4c9" fill="none" stroke-width="4" opacity=".8">
+                        <path d="M0 462Q280 337 563 405T1100 274M0 495Q284 348 565 410T1100 306M70 503Q311 364 571 413T1100 340M144 503Q332 376 581 416T1100 373M220 503Q354 389 591 418T1100 409M315 503Q386 397 605 421T1100 454M408 503Q436 408 620 424T1090 503M501 503Q483 420 655 427T998 503M589 503Q548 428 688 432T903 503"/>
+                    </g>
+                    <path fill="none" stroke="#696f44" stroke-width="2.4" stroke-linecap="round" d="M825 61q12-3 18 6 3-12 16-14m-65 37q9-2 13 5 2-9 12-11m55-5q8-2 12 4 2-8 11-10"/>
+                </g>
+            </svg>
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <p class="location">
+                        <svg class="icon" aria-hidden="true"><use href="#pin"/></svg>
+                        Coimbatore, Tamil Nadu
+                    </p>
+                    <h1 id="hero-title">Naturally grown.<br><em>Locally <span>loved.</span></em></h1>
+                    <p class="intro">Locally sourced organic millets, cold-pressed oils, spices and healthy snacks for your everyday meals.</p>
+                    <a class="button shop-link" href="#products">
+                        Shop Now
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4 12h16m-7-7 7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+                <!-- AI-assisted: Original grocery illustration and reusable drawing elements -->
+                <svg class="groceries" viewBox="0 0 740 520" role="img" aria-label="A sack of golden millet, a bottle of oil, coconut, ground spices and fresh curry leaves">
+                    <defs>
+                        <linearGradient id="cloth">
+                            <stop stop-color="#9c5929"/>
+                            <stop offset=".16" stop-color="#e2a961"/>
+                            <stop offset=".34" stop-color="#ffe2a3"/>
+                            <stop offset=".73" stop-color="#d89445"/>
+                            <stop offset="1" stop-color="#774018"/>
+                        </linearGradient>
+                        <linearGradient id="oil">
+                            <stop stop-color="#723300"/>
+                            <stop offset=".07" stop-color="#d57803"/>
+                            <stop offset=".22" stop-color="#ffd72c"/>
+                            <stop offset=".38" stop-color="#ffbd00"/>
+                            <stop offset=".74" stop-color="#e48d00"/>
+                            <stop offset=".95" stop-color="#974000"/>
+                            <stop offset="1" stop-color="#f4ac00"/>
+                        </linearGradient>
+                        <linearGradient id="wood">
+                            <stop stop-color="#75330e"/>
+                            <stop offset=".27" stop-color="#d17a31"/>
+                            <stop offset=".66" stop-color="#974219"/>
+                            <stop offset="1" stop-color="#492311"/>
+                        </linearGradient>
+                        <linearGradient id="chilli" x2="0" y2="1">
+                            <stop stop-color="#ff8828"/>
+                            <stop offset=".38" stop-color="#ec3a09"/>
+                            <stop offset="1" stop-color="#8f1409"/>
+                        </linearGradient>
+                        <pattern id="jute" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+                            <path d="M0 1h6M1 0v6" stroke="#743a11" opacity=".4"/>
+                            <path d="M0 3h6M3 0v6" stroke="#ffe4b6" opacity=".5"/>
+                        </pattern>
+                        <pattern id="grain" width="21" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(-13)">
+                            <path fill="#ad6319" d="M0 0h21v16H0z"/>
+                            <g stroke="#89400e" stroke-width=".6">
+                                <ellipse cx="3" cy="4" rx="3.3" ry="4" fill="#ffdc79"/>
+                                <circle cx="10" cy="4" r="4" fill="#e69a2b"/>
+                                <circle cx="18" cy="3" r="3.6" fill="#f9c64c"/>
+                                <ellipse cx="5" cy="12" rx="4.5" ry="4" fill="#f4ad26"/>
+                                <circle cx="13" cy="12" r="3.6" fill="#ffe27d"/>
+                                <circle cx="19" cy="10" r="2.6" fill="#f8bf45"/>
+                            </g>
+                            <path stroke="#fff4ac" stroke-linecap="round" stroke-width="1.6" d="M2 3l1-1m5 1 2-1m6 1 1-1M3 11l2-1m7 1 1-1"/>
+                        </pattern>
+                        <pattern id="spice" width="13" height="12" patternUnits="userSpaceOnUse">
+                            <path fill="#ffba40" d="m2 1 2 2-3 1zm6 6 3 1-2 2z"/>
+                            <path d="M6 5h2m2-4h1m-9 8h2" stroke="#9f1c03" stroke-width="2"/>
+                        </pattern>
+                        <filter id="paper" x="0" y="0" width="100%" height="100%">
+                            <feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="3" stitchTiles="stitch"/>
+                            <feComposite in2="SourceGraphic" operator="in"/>
+                            <feBlend in2="SourceGraphic" mode="multiply"/>
+                        </filter>
+                        <radialGradient id="shadow">
+                            <stop stop-color="#563413" stop-opacity=".7"/>
+                            <stop offset="1" stop-color="#834715" stop-opacity="0"/>
+                        </radialGradient>
+                        <g id="leaf">
+                            <path fill="#356522" d="M0 0Q-8-36 20-55T56-90Q68-20 0 0Z"/>
+                            <path fill="#7fa42d" d="M0 0Q-8-36 20-55T56-90Q48-64 26-43T0 0Z"/>
+                            <path d="M-3 8Q4-21 26-43T56-90M6-16 5-37m9 7 1-17m9 6 2-14M6-16l27-12m-19-2 29-10m-19-1 21-9" stroke="#cee069" fill="none" stroke-width="1.5"/>
+                        </g>
+                        <g id="branch">
+                            <path d="M0 0Q31-89 131-160" fill="none" stroke="#596625" stroke-width="4"/>
+                            <use href="#leaf" transform="translate(20 -39) rotate(-62) scale(.92)"/>
+                            <use href="#leaf" transform="translate(24 -43) rotate(48) scale(1.12)"/>
+                            <use href="#leaf" transform="translate(48 -81) rotate(-47) scale(.87)"/>
+                            <use href="#leaf" transform="translate(53 -86) rotate(46) scale(.93)"/>
+                            <use href="#leaf" transform="translate(88 -123) rotate(-38) scale(.73)"/>
+                            <use href="#leaf" transform="translate(92 -127) rotate(49) scale(.82)"/>
+                            <use href="#leaf" transform="translate(122 -154) rotate(19) scale(.9)"/>
+                        </g>
+                        <g id="ear" stroke="#a0611c" stroke-width="1.6">
+                            <path fill="#ebaf40" d="M0 2Q-19-13-12-36Q7-18 0 2Z"/>
+                            <path d="m-10-27 8 22m-10-29-4-31" stroke="#c78b30"/>
+                        </g>
+                        <g id="wheat">
+                            <path d="M0 125V-115" stroke="#b57624" stroke-width="4"/>
+                            <use href="#ear"/><use href="#ear" transform="scale(-1 1)"/>
+                            <use href="#ear" y="-24"/><use href="#ear" transform="translate(0 -24) scale(-1 1)"/>
+                            <use href="#ear" y="-48"/><use href="#ear" transform="translate(0 -48) scale(-1 1)"/>
+                            <use href="#ear" y="-72"/><use href="#ear" transform="translate(0 -72) scale(-1 1)"/>
+                            <use href="#ear" transform="translate(0 -96) rotate(18)"/>
+                        </g>
+                    </defs>
+
+                    <!-- AI-assisted: Ground shadows, grain stalks and curry leaf branches -->
+                    <ellipse fill="url(#shadow)" cx="377" cy="432" rx="358" ry="52"/>
+                    <ellipse fill="#fff3cb" opacity=".9" cx="385" cy="409" rx="334" ry="54"/>
+                    <ellipse fill="url(#shadow)" cx="398" cy="410" rx="312" ry="53"/>
+                    <g filter="url(#paper)">
+                        <use href="#branch" transform="translate(479 330) rotate(3) scale(1.12)"/>
+                        <use href="#branch" transform="translate(516 343) rotate(33) scale(.77)"/>
+                        <use href="#branch" transform="translate(226 371) scale(-.67 .74) rotate(15)"/>
+                        <use href="#wheat" transform="translate(187 248) rotate(-39)"/>
+                        <use href="#wheat" transform="translate(209 224) rotate(-23) scale(1.03)"/>
+                        <use href="#wheat" transform="translate(237 217) rotate(-7) scale(.92)"/>
+
+                        <!-- AI-assisted: Corked glass bottle of golden oil -->
+                        <path fill="url(#cloth)" stroke="#74401a" stroke-width="3" d="M424 42q26-7 53 0l-4 36h-45Z"/>
+                        <ellipse cx="450" cy="42" rx="26" ry="4.5" fill="#edc38b" stroke="#88542d" stroke-width="2"/>
+                        <path d="M431 49v7m6-4v8m22-11v4m6-3v10m7-11v5" stroke="#945220" stroke-width="3"/>
+                        <path fill="#fff1b8" stroke="#72542a" stroke-width="3.5" d="M425 71h51l3 79c1 25 46 26 46 68v170q0 21-74 21t-74-21V218c0-42 45-43 45-68Z"/>
+                        <path fill="url(#oil)" stroke="#ae6912" stroke-width="2" d="M430 115h41l1 37c1 27 46 32 46 66v168q-11 13-67 13t-67-13V218c0-34 44-39 45-66Z"/>
+                        <ellipse fill="#ffdf55" stroke="#b47d1a" stroke-width="2" cx="450" cy="115" rx="21" ry="3"/>
+                        <rect x="419" y="63" width="63" height="21" rx="6" fill="url(#cloth)" stroke="#735527" stroke-width="3"/>
+                        <path stroke="#ffffdf" stroke-width="5" stroke-linecap="round" fill="none" d="M428 69h44m-36 21v62c0 25-39 32-39 59v150"/>
+                        <path stroke="#fff8af" stroke-width="3" fill="none" d="M432 92v59c0 22-42 30-42 62v143m119-154v145"/>
+                        <path d="M384 225q67 12 134 0v113q-67 13-134 0Z" fill="#fff4d1" stroke="#986018" stroke-width="2"/>
+                        <path fill="none" stroke="#b08536" stroke-width="2" d="M386 232q65 12 130 0m-130 99q65 12 130 0"/>
+                        <circle cx="453" cy="284" r="38" fill="#f6e5ab" stroke="#7b842e" stroke-width="2"/>
+                        <use href="#leaves" x="426" y="257" width="54" height="54" color="#275426"/>
+
+                        <!-- AI-assisted: Woven sack, folded rim and individual millet grains -->
+                        <g fill="url(#cloth)">
+                            <path id="sack" stroke="#784318" stroke-width="3" d="M175 226Q156 196 184 185Q280 159 370 189Q392 199 374 230L365 258C394 317 413 379 379 408C340 433 173 437 146 408C122 384 149 292 184 252Z"/>
+                            <use href="#sack" fill="url(#jute)"/>
+                        </g>
+                        <path fill="#8c491e" d="M174 210Q272 145 377 208L361 253H187Z"/>
+                        <path fill="url(#grain)" stroke="#a66821" stroke-width="3" d="M174 221Q190 198 211 191Q221 177 235 177Q269 152 306 170L331 182Q363 191 378 223L317 267H210Z"/>
+                        <path fill="#8c471a" opacity=".57" d="M189 251Q243 276 367 242L376 278Q348 257 309 276L363 256Q260 302 206 268Q165 327 167 373Q155 328 193 264L174 280Z"/>
+                        <path fill="none" stroke="#8d4b23" stroke-width="3" opacity=".7" d="M210 268Q176 331 194 375M202 273Q171 314 166 360m187-95q22 41 18 66m-220 43q7 31 25 34m-16-38q1 22 23 36"/>
+                        <path fill="url(#cloth)" stroke="#814416" stroke-width="3" d="M174 206Q283 242 375 207Q389 206 384 223L377 248Q370 257 350 256Q261 279 169 247L162 223Q154 205 174 206Z"/>
+                        <path fill="none" stroke="#fce0a2" stroke-width="5" d="M169 212Q271 248 377 212"/>
+                        <path stroke="#975b29" stroke-dasharray="5 4" stroke-width="2" fill="none" d="M169 240Q276 275 376 240"/>
+                        <path d="M197 374q59 29 139 8l-3 12q-77 20-137-9Zm1-10q56 26 136 11" fill="#9c4e26" stroke="#9c4e26" opacity=".76"/>
+                        <use href="#wheat" transform="translate(240 342) rotate(-16) scale(.39)"/>
+                        <use href="#wheat" transform="translate(251 341) rotate(14) scale(.44)"/>
+                        <!-- AI-assisted: Coconut half with fibrous shell -->
+                        <g transform="translate(577 338) rotate(28)">
+                            <path d="M-98 0C-96 125 91 131 98 0Z" fill="url(#wood)" stroke="#442010" stroke-width="4"/>
+                            <path d="M-88 20q6 33 46 56m-28-43q20 51 53 54m-36-34 20 23m-7-20q10 22 21 25m4-22 13 30m7-30-2 20m17-25-5 32m22-38-12 31m41-48Q53 69 43 73m40-49L66 59" stroke="#462112" fill="none" stroke-width="3"/>
+                            <path d="M-85 36q14 29 49 47m-31-40 25 31m11-18q2 14 21 33m3-30 9 37m12-40-4 28m27-31-10 27m35-41L40 79" stroke="#e7a05d" fill="none" stroke-width="2"/>
+                            <ellipse rx="99" ry="60" fill="#fff9e2" stroke="#552511" stroke-width="7"/>
+                            <ellipse rx="73" ry="39" fill="#e6caa0" stroke="#fff" stroke-width="5"/>
+                            <path d="M-72 4C-38-29 41-34 71 6C54 50-57 49-72 4Z" fill="#fffdf0"/>
+                        </g>
+                        <use href="#branch" transform="translate(478 446) rotate(29) scale(.82 .73)"/>
+
+                        <!-- AI-assisted: Wooden spice bowl, red chillies and scattered seeds -->
+                        <ellipse fill="url(#shadow)" cx="376" cy="456" rx="140" ry="22"/>
+                        <path d="M266 361Q275 423 331 450Q384 466 438 450Q492 419 498 361Z" fill="url(#wood)" stroke="#582b17" stroke-width="4"/>
+                        <path fill="none" stroke="#582512" stroke-width="3" d="M271 376c48 32 170 34 222-1m-209 28c44 25 153 31 197 0m-181 21q81 33 163 0m-141 21q61 17 124-1"/>
+                        <path fill="none" stroke="#efa251" stroke-width="2" d="M279 389q70 37 179 11m-161 9q54 22 107 20m-93 1q35 14 73 13"/>
+                        <ellipse cx="382" cy="362" rx="116" ry="33" fill="#673010" stroke="#d78b46" stroke-width="7"/>
+                        <path fill="url(#chilli)" d="M277 367Q293 345 318 337L367 306Q380 295 402 309L456 342Q477 349 487 367C455 397 313 395 277 367Z"/>
+                        <path fill="url(#spice)" opacity=".76" d="M277 367Q293 345 318 337L367 306Q380 295 402 309L456 342Q477 349 487 367C455 397 313 395 277 367Z"/>
+                        <g id="pepper">
+                            <path fill="url(#chilli)" stroke="#7a260d" stroke-width="2.5" d="M69 414Q126 420 167 391C198 369 226 361 236 381C249 412 140 443 69 414Z"/>
+                            <path fill="none" stroke="#ffb469" stroke-width="4" stroke-linecap="round" d="M124 417Q149 414 185 391"/>
+                            <path fill="#436520" d="M212 374Q240 374 258 342Q269 341 259 354L239 378L235 401Q232 378 213 389L222 380Z"/>
+                        </g>
+                        <use href="#pepper" transform="translate(109 -15) rotate(13 80 414) scale(.87 .98)"/>
+                        <use href="#leaf" transform="translate(160 418) rotate(-99) scale(.88)"/>
+                        <use href="#leaf" transform="translate(160 418) rotate(-144) scale(.76)"/>
+                        <g fill="#40241b" stroke="#884a22" stroke-width="2">
+                            <circle cx="514" cy="446" r="7"/><circle cx="538" cy="436" r="6"/>
+                            <circle cx="495" cy="458" r="6"/><circle cx="561" cy="451" r="5"/>
+                            <circle cx="261" cy="437" r="6"/><circle cx="241" cy="450" r="5"/>
+                        </g>
+                        <path fill="url(#grain)" d="M149 453q50-19 84-7-38 18-84 7Zm399-21q28-17 66-5-19 11-66 5Z"/>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- AI-assisted: Product introduction and labelled search field -->
+        <section class="container products" id="products" aria-labelledby="products-title">
+            <div class="products-heading">
+                <div>
+                    <h2 id="products-title">Our Products<svg aria-hidden="true"><use href="#leaves"/></svg></h2>
+                    <p>Explore our selection of organic pantry essentials.</p>
+                </div>
+                <div class="search">
+                    <label for="search-input">Search products</label>
+                    <div class="search-field">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="10.5" cy="10.5" r="7.5"/>
+                            <path d="m16 16 5 5"/>
+                        </svg>
+                        <input type="search" id="search-input" placeholder="Search by name…">
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI-assisted: Category buttons and live updates for Task 2 -->
+            <div class="toolbar">
+                <div id="filter-buttons" role="group" aria-label="Product categories">
+                    <button type="button" aria-pressed="true" data-category="All">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="3" width="7" height="7" rx="1"/>
+                            <rect x="14" y="3" width="7" height="7" rx="1"/>
+                            <rect x="3" y="14" width="7" height="7" rx="1"/>
+                            <rect x="14" y="14" width="7" height="7" rx="1"/>
+                        </svg>All
+                    </button>
+                    <button type="button" aria-pressed="false" data-category="Millets">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3 21 16 8q-1-5 6-6 0 7-6 6Zm-4 4Q7 10 10 4q5 3 2 8Zm-5 5q-5-2-2-8 5 3 2 8Zm5-5q2 5 8 2-3-5-8-2Zm-5 5q2 5 8 2-3-5-8-2Z"/>
+                        </svg>Millets
+                    </button>
+                    <button type="button" aria-pressed="false" data-category="Oils">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 2C9 7 5 10 5 15a7 7 0 0 0 14 0c0-5-4-8-7-13ZM9 15q0 2 2 3"/>
+                        </svg>Oils
+                    </button>
+                    <button type="button" aria-pressed="false" data-category="Spices">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M2 20Q11 16 12 9C14 4 22 8 20 12Q17 21 2 20ZM13 8q1 4 7 4m-3-5q0-4 4-5"/>
+                        </svg>Spices
+                    </button>
+                    <button type="button" aria-pressed="false" data-category="Snacks">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21.5 12A9.5 9.5 0 1 1 12 2.5c0 3 1 5 5 5q0 4.5 4.5 4.5Z"/>
+                            <path stroke-width="2.8" d="M8 9h.1m1 6h.1m5-1h.1"/>
+                        </svg>Snacks
+                    </button>
+                </div>
+                <p id="result-count" aria-live="polite">Showing 1 product</p>
+            </div>
+            <p id="status" role="status"></p>
+
+            <!-- AI-assisted: Single sample card for replacement in Task 2 -->
+            <div id="product-grid">
+                <article class="product-card" data-id="P01">
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x200?text=P01" width="300" height="200" alt="Foxtail Millet 1 kg (P01)">
+                    </div>
+                    <div class="product-info">
+                        <p class="category">Millets</p>
+                        <h3>Foxtail Millet 1 kg</h3>
+                        <p class="price">₹120.00</p>
+                        <button type="button" class="button add-to-cart">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M2 3h3l3 13h11l2-9H6"/>
+                                <circle cx="9" cy="20" r="1.2"/>
+                                <circle cx="18" cy="20" r="1.2"/>
+                            </svg>
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- AI-assisted: Local shop story -->
+        <section class="about" id="about" aria-labelledby="about-title">
+            <div class="container about-inner">
+                <h2 id="about-title">About Thendral Organics</h2>
+                <p>We’re a small organic grocery shop in Gandhipuram, Coimbatore. We source food locally, from the millets you simmer for breakfast to the oils and spices that bring a family meal together.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- AI-assisted: Footer branding, navigation and shop contact details -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-inner">
+                <div>
+                    <a class="brand" href="#home">
+                        <svg aria-hidden="true"><use href="#leaves"/></svg>
+                        <span>Thendral <small>Organics</small></span>
+                    </a>
+                    <p>Locally sourced organic groceries for everyday kitchens in Coimbatore.</p>
+                </div>
+                <div>
+                    <h2>Quick links</h2>
+                    <nav aria-label="Footer">
+                        <a href="#home">Home</a>
+                        <a href="#products">Products</a>
+                        <a href="#about">About</a>
+                        <a href="#contact">Contact</a>
+                    </nav>
+                </div>
+                <div>
+                    <h2>Contact</h2>
+                    <address>
+                        <p><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>12, Gandhipuram, Coimbatore – 641012</p>
+                        <a href="https://wa.me/919876543210">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M4 17a10 10 0 1 1 3 3l-5 2Z"/>
+                                <path d="M8 8c1 4 4 7 8 8m-8-8 1-1 1.5 2L9 10m7 6 1-1-2-1.5-1 1.5"/>
+                            </svg>
+                            WhatsApp: 98765 43210
+                        </a>
+                    </address>
+                </div>
+            </div>
+            <p class="copyright">© 2026 Thendral Organics</p>
+        </div>
+    </footer>
+</body>
+</html>

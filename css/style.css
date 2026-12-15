@@ -1,0 +1,765 @@
+/* AI-assisted: Brand colours, typography and shared layout */
+:root {
+    --primary: #2E7D32;
+    --cream: #FFF8E1;
+    --text: #1B1B1B;
+    --forest: #153c29;
+    --deep-green: #205f28;
+    --muted: #565f55;
+    --border: #d7dfd5;
+    --light: #f1f7eb;
+    --serif: Georgia, "Times New Roman", serif;
+    --radius: 10px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body, h1, h2, h3, p {
+    margin: 0;
+}
+
+body {
+    font: 1rem/1.55 "Segoe UI", Arial, sans-serif;
+    color: var(--text);
+    background: white;
+}
+
+h1, h2 {
+    font-family: var(--serif);
+    line-height: 1.1;
+    letter-spacing: -.035em;
+    color: var(--forest);
+}
+
+h2 {
+    font-size: clamp(2rem, 3.2vw, 2.875rem);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img, svg {
+    display: block;
+    max-width: 100%;
+}
+
+.container {
+    width: min(90%, 1200px);
+    margin-inline: auto;
+}
+
+.symbols {
+    position: absolute;
+}
+
+.icon {
+    flex: none;
+    width: 1.25rem;
+    height: 1.25rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* AI-assisted: Interactive states and shared buttons */
+button, input {
+    font: inherit;
+    color: inherit;
+}
+
+button, .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    min-height: 44px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.button {
+    padding: .75rem 1.5rem;
+    color: white;
+    background: var(--primary);
+    border-radius: var(--radius);
+}
+
+.button:hover:not(:disabled) {
+    background: var(--deep-green);
+}
+
+:focus-visible {
+    outline: 3px solid var(--deep-green);
+    outline-offset: 4px;
+}
+
+/* AI-assisted: Header with a second navigation row on smaller screens */
+header {
+    background: white;
+    border-bottom: 1px solid #e6e7d9;
+}
+
+.header-inner {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: .5rem;
+    padding-block: .875rem .375rem;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: .25em;
+    width: fit-content;
+    min-height: 44px;
+    font: bold clamp(1.32rem, 3.2vw, 1.875rem)/1 var(--serif);
+    letter-spacing: -.04em;
+    color: var(--forest);
+}
+
+.brand svg {
+    width: 1.58em;
+    height: 1.58em;
+    color: var(--primary);
+}
+
+.brand small {
+    display: block;
+    margin-top: .36em;
+    text-align: center;
+    font: 700 .39em/1.15 "Segoe UI", Arial, sans-serif;
+    letter-spacing: .31em;
+    text-transform: uppercase;
+    color: var(--primary);
+}
+
+nav, nav a, .cart {
+    display: flex;
+    align-items: center;
+}
+
+nav a {
+    min-height: 44px;
+}
+
+header nav {
+    grid-column: 1 / -1;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-size: .9375rem;
+    font-weight: 500;
+}
+
+header nav a {
+    position: relative;
+}
+
+header nav a::after {
+    position: absolute;
+    content: "";
+    inset: auto 0 2px;
+    height: 2px;
+    background-color: var(--primary);
+    transform: scaleX(0);
+}
+
+header nav a:hover,
+body:not(:has(main :target, footer:target)) header nav a[href="#home"],
+body:has(#products:target) header a[href="#products"],
+body:has(#about:target) header a[href="#about"],
+body:has(#contact:target) header a[href="#contact"] {
+    color: var(--primary);
+}
+
+header nav a:hover::after,
+body:not(:has(main :target, footer:target)) header nav a[href="#home"]::after,
+body:has(#products:target) header a[href="#products"]::after,
+body:has(#about:target) header a[href="#about"]::after,
+body:has(#contact:target) header a[href="#contact"]::after {
+    transform: scaleX(1);
+}
+
+.cart {
+    grid-area: 1 / 2;
+    gap: .4rem;
+    padding: .625rem .5rem;
+    border-radius: var(--radius);
+    color: var(--deep-green);
+    background: var(--light);
+    font-size: .8125rem;
+    font-weight: 600;
+}
+
+.divider {
+    margin-inline: .12em;
+    font-weight: 400;
+}
+
+/* AI-assisted: Hero text, layered landscape and grocery artwork */
+.hero {
+    position: relative;
+    isolation: isolate;
+    background: var(--cream);
+}
+
+.hero-inner {
+    display: grid;
+    align-items: center;
+}
+
+.landscape {
+    position: absolute;
+    z-index: -1;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: min(80vw, 55%);
+}
+
+.hero-copy {
+    padding-top: 2.5rem;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: .45rem;
+    color: var(--deep-green);
+    font-size: .75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .135em;
+}
+
+.location .icon {
+    width: 1.125rem;
+}
+
+h1 {
+    margin-block: 1rem 1.5rem;
+    font-size: clamp(2rem, 10.5vw, 3.5rem);
+    line-height: 1.08;
+    letter-spacing: -.05em;
+}
+
+h1 em {
+    color: var(--primary);
+}
+
+h1 span {
+    position: relative;
+    white-space: nowrap;
+}
+
+h1 span::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 -.1em -3%;
+    height: .17em;
+    border-top: .065em solid #e9ad36;
+    border-radius: 50%;
+    transform: rotate(-3deg);
+}
+
+.intro {
+    max-width: 30rem;
+    color: #404b3e;
+    line-height: 1.65;
+}
+
+.shop-link {
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding: .875rem 1.75rem;
+    box-shadow: 0 4px 9px #205f281c;
+}
+
+.groceries {
+    width: 100%;
+    height: auto;
+    max-width: 34rem;
+    justify-self: center;
+}
+
+/* AI-assisted: Products heading and search */
+.products {
+    padding-block: clamp(2.5rem, 4vw, 4rem) clamp(3rem, 6vw, 6rem);
+}
+
+.products-heading, .toolbar {
+    display: grid;
+    gap: 1.25rem;
+    align-items: center;
+}
+
+.products-heading h2 {
+    display: flex;
+    align-items: center;
+    gap: .3em;
+}
+
+.products-heading h2 svg {
+    width: .78em;
+    height: .78em;
+    color: var(--primary);
+    transform: rotate(12deg);
+}
+
+.products-heading p {
+    color: var(--muted);
+    margin-top: .5rem;
+}
+
+.search label {
+    display: block;
+    font-size: .9rem;
+    font-weight: 600;
+    margin-bottom: .425rem;
+}
+
+.search-field {
+    position: relative;
+}
+
+.search-field .icon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--muted);
+    pointer-events: none;
+}
+
+input[type="search"] {
+    display: block;
+    width: 100%;
+    padding: .75rem 1rem .75rem 2.875rem;
+    border: 1px solid #bec9bc;
+    border-radius: var(--radius);
+    background: white;
+}
+
+input::placeholder {
+    color: #636b62;
+    opacity: 1;
+}
+
+/* AI-assisted: Category controls, count and status */
+.toolbar {
+    margin-block: 1.75rem 1.5rem;
+    gap: 1rem;
+}
+
+#filter-buttons {
+    display: flex;
+    gap: .625rem;
+    flex-wrap: wrap;
+}
+
+#filter-buttons button {
+    border-radius: 2rem;
+    background: white;
+    border-color: var(--border);
+    padding: .5rem 1rem;
+    color: #303d30;
+    font-size: .9375rem;
+}
+
+#filter-buttons .icon {
+    color: var(--primary);
+    width: 1.125rem;
+    height: 1.125rem;
+}
+
+#filter-buttons button:hover {
+    background: var(--light);
+    border-color: var(--primary);
+}
+
+#filter-buttons [aria-pressed="true"] {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+#filter-buttons [aria-pressed="true"]:hover {
+    background: var(--deep-green);
+}
+
+#filter-buttons [aria-pressed="true"] .icon {
+    color: inherit;
+}
+
+#result-count, #status {
+    color: var(--muted);
+    font-size: .9375rem;
+}
+
+#status:not(:empty) {
+    margin-bottom: 1rem;
+}
+
+#status.error {
+    color: #a42713;
+}
+
+/* AI-assisted: Product grid container and reusable cards */
+#product-grid {
+    display: grid;
+    gap: 1.5rem;
+   #product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    width: 100%;
+}
+
+/* Tablet - 2 columns */
+@media (min-width: 600px) {
+    #product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Desktop - 4 columns */
+@media (min-width: 1024px) {
+    #product-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: white;
+    border: 1px solid #e3e8df;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px #1639240b;
+}
+
+.product-card:hover {
+    box-shadow: 0 8px 24px #1639241a;
+}
+
+.product-image {
+    position: relative;
+    background-color: var(--light);
+    border-radius: 15px 15px 0 0;
+}
+
+.product-image img {
+    position: relative;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+/* AI-assisted: Offline fallback for the sample image in browsers
+   that render pseudo-elements on failed images. */
+[data-id="P01"] img::before {
+    content: "P01";
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: var(--light);
+    color: var(--deep-green);
+    font: 2rem var(--serif);
+    border-radius: inherit;
+}
+
+.product-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .5rem;
+    padding: 1.25rem;
+}
+
+.category, .out-of-stock {
+    padding: .2rem .625rem;
+    color: var(--deep-green);
+    background: var(--light);
+    font-size: .8125rem;
+    font-weight: 600;
+    border-radius: 6px;
+}
+
+.product-info h3 {
+    font-size: 1.125rem;
+    line-height: 1.4;
+}
+
+.price {
+    margin-top: auto;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--deep-green);
+}
+
+.add-to-cart {
+    margin-top: .5rem;
+    width: 100%;
+    padding-inline: .5rem;
+}
+
+/* AI-assisted: Unavailable products for Task 2 */
+.out-of-stock {
+    position: absolute;
+    inset: .75rem auto auto .75rem;
+    color: #872816;
+    background: #fff1e6;
+}
+
+button:disabled {
+    color: #50574d;
+    background: #e3e7df;
+    cursor: not-allowed;
+}
+
+/* AI-assisted: About and contact */
+.about {
+    padding-block: clamp(2.5rem, 5vw, 5rem);
+    background: var(--cream);
+}
+
+.about-inner, .footer-inner {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.about h2 {
+    font-size: clamp(1.75rem, 2.6vw, 2.375rem);
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+}
+
+.about p {
+    color: #414b3d;
+    line-height: 1.8;
+    max-width: 68ch;
+}
+
+footer {
+    padding-top: 3rem;
+    background: #123a27;
+    color: #e2ebdf;
+    font-size: .9375rem;
+}
+
+footer .brand, footer .brand svg, footer .brand small {
+    color: #f5f9e6;
+}
+
+footer .brand + p {
+    max-width: 35ch;
+    margin-top: 1rem;
+}
+
+footer h2 {
+    margin-bottom: .75rem;
+    font: 600 1.125rem/1.4 "Segoe UI", Arial, sans-serif;
+    letter-spacing: normal;
+    color: white;
+}
+
+footer nav {
+    flex-wrap: wrap;
+    column-gap: 1rem;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    text-underline-offset: .25em;
+}
+
+footer a:focus-visible {
+    outline-color: var(--cream);
+}
+
+address {
+    font-style: normal;
+}
+
+address p, address a {
+    display: flex;
+    align-items: flex-start;
+    gap: .625rem;
+    min-height: 44px;
+    padding-block: .5rem;
+}
+
+address .icon {
+    margin-top: .125rem;
+    color: #c5dc9d;
+}
+
+.copyright {
+    margin-top: 2rem;
+    border-top: 1px solid #ffffff36;
+    padding-block: 1.25rem;
+    color: #d4e2d1;
+    font-size: .875rem;
+}
+
+/* AI-assisted: Mobile-first layout changes */
+@media (min-width: 600px) {
+    /* TODO (assessment): Set two equal columns on #product-grid. */
+    .product-card:only-child {
+        max-width: 22rem;
+    }
+
+    header nav {
+        justify-content: center;
+        gap: 2rem;
+        font-size: 1rem;
+    }
+
+    .cart {
+        gap: .65rem;
+        padding: .75rem 1rem;
+        font-size: .9375rem;
+    }
+
+    .cart .icon {
+        width: 1.45rem;
+        height: 1.45rem;
+    }
+
+    .products-heading {
+        grid-template-columns: 1fr 39%;
+    }
+
+    .footer-inner {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-inner > :first-child {
+        grid-column: 1 / -1;
+    }
+
+    footer nav {
+        align-items: start;
+        flex-direction: column;
+    }
+}
+
+@media (min-width: 768px) {
+    .hero-inner {
+        grid-template-columns: 48% 52%;
+    }
+
+    .hero-copy {
+        padding-block: clamp(2.75rem, 4.6vw, 4.5rem);
+    }
+
+    .hero .landscape {
+        width: 75%;
+        height: 100%;
+    }
+
+    .groceries {
+        width: 112%;
+        max-width: none;
+        justify-self: end;
+        margin-right: -4%;
+    }
+
+    h1 {
+        font-size: min(5.02vw, 4.125rem);
+    }
+
+    .intro {
+        width: 96%;
+        font-size: clamp(1rem, 1.35vw, 1.125rem);
+    }
+
+    .products-heading {
+        grid-template-columns: 1fr min(36%, 24rem);
+    }
+
+    .toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .about-inner {
+        grid-template-columns: 35% 1fr;
+        align-items: center;
+    }
+}
+
+@media (min-width: 900px) {
+    .header-inner {
+        grid-template-columns: 1fr auto 1fr;
+        padding-block: 1.125rem;
+    }
+
+    header nav {
+        grid-column: 2;
+        gap: clamp(1.625rem, 3.15vw, 3rem);
+    }
+
+    .cart {
+        grid-area: 1 / 3;
+        justify-self: end;
+    }
+
+    .footer-inner {
+        grid-template-columns: 1.1fr .65fr 1fr;
+    }
+
+    .footer-inner > :first-child {
+        grid-column: auto;
+    }
+}
+
+@media (min-width: 1024px) {
+    /* TODO (assessment): Set four equal columns on #product-grid. */
+    #filter-buttons {
+        gap: .875rem;
+    }
+
+    #filter-buttons button {
+        padding-inline: 1.375rem;
+    }
+
+    .shop-link {
+        margin-top: 1.875rem;
+    }
+}
+
+/* AI-assisted: Keep motion optional */
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    a, button, .product-card, header nav a::after, .shop-link .icon {
+        transition: color .2s, background-color .2s, border-color .2s, box-shadow .2s, transform .2s;
+    }
+
+    .shop-link:hover .icon {
+        transform: translateX(3px);
+    }
+
+    .product-card:hover {
+        transform: translateY(-3px);
+    }
+}
